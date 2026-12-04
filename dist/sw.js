@@ -1,7 +1,7 @@
 const SCOPE = new URL(self.registration.scope);
 const PREFIX = `trama-biblica:${SCOPE.pathname}:`;
 // Incrementa la versión correspondiente al publicar cambios en interfaz o datos.
-const SHELL_CACHE = `${PREFIX}shell-1`;
+const SHELL_CACHE = `${PREFIX}shell-2`;
 const DATA_VERSION = 1;
 const DATA_PREFIX = `${PREFIX}biblia-`;
 const ORIGINALS_CACHE = `${PREFIX}originales-${DATA_VERSION}`;
@@ -9,7 +9,7 @@ const STATE_CACHE = `${PREFIX}estado`;
 const STATE_KEY = new URL('.trama-biblia/offline', SCOPE);
 const SHELL = [
   'index.html', 'styles.css', 'app.js', 'data.js', 'personal.js', 'personal.css',
-  'reader-tools.js', 'reader-tools.css', 'offline.js', 'manifest.webmanifest',
+  'reader-tools.js', 'reader-tools.css', 'offline.js', 'install.js', 'manifest.webmanifest',
   'assets/icon-32.png', 'assets/icon-180.png', 'assets/icon-192.png',
   'assets/icon-512.png', 'assets/icon-maskable-512.png',
 ];

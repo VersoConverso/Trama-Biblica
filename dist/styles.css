@@ -38,8 +38,7 @@ h1,h2{font-family:var(--serif)}
 .brand{color:var(--ink);display:inline-flex;align-items:center;gap:11px;text-decoration:none;font-family:var(--serif);font-size:1.13rem;line-height:1.15;font-weight:500;white-space:nowrap}
 .sidebar .brand{margin:0 4px 33px}
 .brand strong{font-weight:700}
-.brand-mark{background:#702b50;color:#fff1f7;border-radius:12px;inline-size:41px;block-size:41px;flex:none;display:grid;place-items:center;box-shadow:0 3px 8px #7d31562b}
-.brand-mark .symbol{font-size:1.5rem}
+.brand-mark{display:block;inline-size:41px;block-size:41px;flex:none;border-radius:12px;box-shadow:0 3px 8px #7d31562b}
 .nav-list,.nav-footer{display:grid;gap:5px}
 .nav-footer{margin-top:auto;border-top:1px solid var(--line);padding-top:14px}
 .nav-item{display:flex;gap:10px;align-items:center;width:100%;min-height:46px;text-align:left;padding:9px 10px;border-radius:9px;color:var(--muted);font-size:.9rem;line-height:1.25;font-weight:620}
@@ -182,6 +181,10 @@ dialog::backdrop{background:#24121fd0}
 .settings-section{display:grid;gap:7px;padding:14px 0;border-bottom:1px solid var(--line-soft);justify-items:start}
 .settings-section:last-child{border-bottom:0}
 .settings-section h3{font-size:1rem}
+.install-intro{display:flex;align-items:center;gap:11px}
+.install-icon{display:block;flex:none;border-radius:13px}
+#install-status:empty{display:none}
+@media (display-mode:standalone){[data-install-preferences]{display:none}}
 .settings-note{font-size:.88rem;color:var(--muted)}
 .settings-segmented{max-width:100%;flex-wrap:wrap}
 .check-row{font-size:.92rem;display:flex;align-items:center;gap:6px;min-height:41px}
@@ -213,7 +216,6 @@ dialog::backdrop{background:#24121fd0}
   .topbar-inner{gap:12px}
   .mobile-brand{display:inline-flex}
   .mobile-brand .brand-mark{width:34px;height:34px;border-radius:9px}
-  .mobile-brand .brand-mark .symbol{font-size:1.3rem}
   .main{padding-bottom:70px}
   .toast{bottom:calc(64px + env(safe-area-inset-bottom))}
 }

@@ -2,6 +2,7 @@ import { loadCatalog } from './data.js';
 import { createPersonal } from './personal.js';
 import { createReaderTools } from './reader-tools.js';
 import { setupOffline } from './offline.js';
+import { setupInstall } from './install.js';
 
 const $ = (id) => document.getElementById(id);
 const PREFS_KEY = 'trama-biblica-preferencias-v1';
@@ -501,6 +502,11 @@ function wire() {
     const target = control.hasAttribute('data-preferences') ? 'preferences' : 'sources';
     control.addEventListener('click', () => $(target).showModal());
   }
+  document.querySelectorAll('[data-install-preferences]').forEach((control) => control.addEventListener('click', () => {
+    $('preferences').showModal();
+    const install = $('install-button');
+    (install.disabled ? $('install-status') : install).focus();
+  }));
   document.querySelectorAll('[data-close]').forEach((control) => control.addEventListener('click', () => $(control.dataset.close).close()));
   document.querySelectorAll('dialog.dialog').forEach((dialog) =>
     dialog.addEventListener('click', (event) => { if (event.target === dialog && dialog.id !== 'mobile-details') dialog.close(); }));
@@ -637,5 +643,6 @@ async function initialize() {
 }
 
 wire();
+setupInstall({ button: $('install-button'), status: $('install-status'), notify });
 setupOffline({ button: $('offline-button'), status: $('offline-status'), notify });
 initialize();
