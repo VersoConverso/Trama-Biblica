@@ -1,7 +1,7 @@
 const SCOPE = new URL(self.registration.scope);
 const PREFIX = `trama-biblica:${SCOPE.pathname}:`;
 // Incrementa la versión correspondiente al publicar cambios en interfaz o datos.
-const SHELL_CACHE = `${PREFIX}shell-2`;
+const SHELL_CACHE = `${PREFIX}shell-3`;
 const DATA_VERSION = 1;
 const DATA_PREFIX = `${PREFIX}biblia-`;
 const ORIGINALS_CACHE = `${PREFIX}originales-${DATA_VERSION}`;
