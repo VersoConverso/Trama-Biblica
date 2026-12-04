@@ -1,0 +1,33 @@
+Fuentes de los datos bíblicos de Trama Bíblica
+
+Trama Bíblica usa los datos preparados por Ismael Pérez Valdez para Conexiones de la Biblia. Los textos y los índices se reutilizan del commit 699954c64dc27cea6363919719653060480549d4. La navegación, búsqueda y presentación corresponden a esta aplicación.
+https://github.com/VersoConverso/Conexiones-de-la-Biblia/blob/699954c64dc27cea6363919719653060480549d4/README.md#fuentes-y-licencias
+
+Referencias cruzadas
+OpenBible.info, Cross References (febrero de 2016), licencia Creative Commons Attribution. La colección se basa en el Treasury of Scripture Knowledge y otras fuentes. Los votos reflejan el respaldo de usuarios de OpenBible.info. Conexiones de la Biblia modificó los datos al unificar relaciones duplicadas, ajustar la numeración y clasificar relaciones con un método automático aplicado a la Reina-Valera 1909.
+https://www.openbible.info/labs/cross-references/
+https://versoconverso.github.io/Conexiones-de-la-Biblia/#fuentes
+
+Traducciones
+Reina-Valera 1909, dominio público. Texto de open-bibles, ajustado a la numeración usada en Conexiones de la Biblia y cotejado con scrollmapper.
+https://github.com/seven1m/open-bibles
+https://github.com/scrollmapper/bible_databases
+
+Biblia en Español Sencillo 2026, traducida y editada por Irma Flores para AudioBiblia.org, dominio público. Edición de eBible.org del 30 de octubre de 2026. Conexiones de la Biblia retiró marcas añadidas y reunió los títulos de los salmos con el versículo inicial.
+https://audiobiblia.org/
+https://ebible.org/
+
+Hebreo, arameo, griego, léxico y concordancia
+STEPBible-Data de Tyndale House, Cambridge, y STEPBible.org, CC BY 4.0. Los datos adaptados para Conexiones de la Biblia proceden de TAHOT, TAGNT, TBESH y TBESG. La adaptación ajustó la numeración, quitó acentos de cantilación y tradujo los códigos gramaticales y las glosas de léxico. Los archivos adaptados de STEPBible-Data se distribuyen bajo la misma licencia.
+https://STEPBible.github.io/STEPBible-Data/
+https://creativecommons.org/licenses/by/4.0/
+
+La traducción literal del Nuevo Testamento procede de la columna española de TAGNT, del Proyecto GALEED (E. Barrientos), según Open Greek New Testament (Eliran Wong), CC BY-SA 4.0. Esas glosas se distribuyen bajo la misma licencia.
+https://github.com/eliranwong/OpenGNT
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Letra roja
+Los intervalos los calculó Conexiones de la Biblia con Glyssen, Copyright © 2014–2020 SIL LSDev y Faith Comes By Hearing (MIT), y MACULA Quotation and Speaker Data, © 2023 Clear Bible, Inc. (CC BY 4.0), con correspondencias de versificación de Copenhagen Alliance (CC BY-SA 4.0). El cálculo es aproximado y tiene correcciones manuales.
+https://github.com/sillsdev/Glyssen
+https://github.com/Clear-Bible/speaker-quotations/
+https://github.com/Copenhagen-Alliance/versification-specification
